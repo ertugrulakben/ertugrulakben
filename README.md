@@ -12,7 +12,7 @@ I'm a Turkish AI strategist, entrepreneur, and researcher based in Antalya. I fo
 
 In 2025, I conducted **AI-MOI Turkey 2025** research - surveying 490 companies and 1,414 participants across Turkey's seven regions to measure AI maturity in businesses. Result: Average score of 14.03/100, with only 8.6% of SMEs actively using AI.
 
-I serve as **Board Advisor at MASİAD** (Manavgat Industrialists and Business People Association) since 2024, leading the organization's digital transformation and AI strategy.
+I serve as **Board Advisor at MASİAD** (Manavgat Industrialists and Business People Association) since 2024, leading the organization's digital transformation and AI strategy. I also serve as **Board Advisor at the Chamber of Civil Engineers Representative Office** (İnşaat Mühendisleri Odası Temsilciliği).
 
 I also built **Artur** (named JARVIS until October 2026), my personal AI operating system on Claude Code: 114 skills, 61 agents and 22 MCP servers, driven from my phone over Telegram, with live voice calls, WhatsApp automation and autonomous operation modes.
 
