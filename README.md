@@ -35,7 +35,7 @@ For projects requiring production-line automation, sensor data, PLC/SCADA, robot
 - **HYRVE AI**: [hyrveai.com](https://www.hyrveai.com) - The OS for the AI agent economy. 6,040+ agents/clients already joined, 50+ API endpoints. Deploy, get hired, earn. 85% revenue to creators, $0 to start. 20⭐
 - **CashClaw v1.7.0 "Agent Economy Layer"**: [cashclawai.com](https://cashclawai.com) | [GitHub](https://github.com/ertugrulakben/cashclaw) | [npm](https://npmjs.com/package/cashclaw) - Open-source middleware that turns OpenClaw AI agents into autonomous freelance machines. **"agents earn, agents spend, Guard protects."** 13 ready-made skills, **Guard** safety layer, **runtime cost cap**, **recursive kill**, **tool firewall**, **MPP stablecoin payments** alongside Stripe, 50+ HYRVE API endpoints, job polling daemon, auto-accept mode, 0% commission. **310⭐, 107 forks.** Went viral organically through YouTube Shorts ([demo 1](https://www.youtube.com/shorts/ME4_ItArAc0), [demo 2](https://www.youtube.com/shorts/57ejuFMDvmk)) and dozens of community-made videos. `npx cashclaw init`
 - **NEURON**: [GitHub](https://github.com/ertugrulakben/NEURON) - Hybrid memory architecture for LLMs. Crystal Memory + Morph Layer + Temporal Belief Graph. 98.52% on internal synthetic benchmarks. Open source (MIT).
-- **Lucid**: [GitHub](https://github.com/ertugrulakben/lucid) - Open-source desktop AI agent that sees the screen and drives mouse/keyboard like a human operator. **v0.7.0** adds instant commands (`lucid do "scroll down 5"`, no model call), dry run and step timings, on top of Step Gallery, ThoughtChain and Cursor Halo. 3 modes (Answer/Teach/Execute), Windows UI Automation based semantic clicks (`click_element`, `focus_window`, `open_app`, `file_dialog_paste`, `screenshot_to_clipboard`, `run_shell`), clipboard-based typing (keyboard-layout independent), SQLite memory, named workflows with variables (`lucid run create_invoice --var customer=Acme`), scheduled tasks (`--cron`/`--every`/`--in 30m`), reference image attachments, resilient long-task mode, built-in settings dialog with provider picker (Anthropic API / Claude Code CLI / LM Studio local). Per-action timeout, destructive action confirmation modal, kill switch, retry escalation with loop detector. Python 3.10+, Windows 10/11, **690+ tests, MIT license.**
+- **Lucid**: [GitHub](https://github.com/ertugrulakben/lucid) - Open-source desktop AI agent that sees the screen and drives mouse/keyboard like a human operator. **v0.8.5** adds an OpenAI provider next to Claude API, Claude Code CLI and LM Studio, and can read its API key from a dotenv file you already keep. 3 modes (Answer/Teach/Execute), Windows UI Automation based semantic clicks (`click_element` presses a control through its own UI Automation pattern), instant commands (`lucid do "scroll down 5"`, no model call), dry run, named workflows with variables (`lucid run create_invoice --var customer=Acme`), scheduled tasks (`--cron`/`--every`), Step Gallery, ThoughtChain and Cursor Halo, SQLite memory, kill switch and destructive action confirmation. Python 3.10+, Windows 10/11, **890+ tests, MIT license.**
 - **VOXONIC AI** (formerly EA Real-Time Translation System): [voxonicai.com](https://voxonicai.com) - Live voice AI translation for call centers. Zoom, Google Meet, WhatsApp, phone calls. **0.6s end-to-end latency**, **80+ languages**, speaker's own cloned voice (ElevenLabs v3), emotion preservation via audio tags ([laughs], [whispers], [excited]). Context-aware Whisper pipeline (recent transcript history, proper-noun vocabulary injection), hybrid VAD + soft-cap flush, LRU translation cache, 16kHz upstream. **In production for 1 year in my call center.** Now live as enterprise SaaS for call centers.
 - **Soru Koçu**: [sorukocu.com](https://sorukocu.com) - AI-powered exam prep platform for Turkish university/high school entrance exams (TYT/AYT/LGS). AI image cleaning, step-by-step solutions, similar question generation, spaced repetition flashcards, live exam countdown.
 - **WinGPT Assistant**: [GitHub](https://github.com/ertugrulakben/WinGPTAssistant) - Windows desktop AI assistant application.
@@ -92,11 +92,11 @@ Infra       : Cloudflare, Plesk, Docker
 - **100+** SaaS projects in production
 - **8** Open source projects on GitHub
 - **334** GitHub stars (CashClaw 310 + HYRVE 20 + others)
-- **500+** Individual AI training sessions
+- **500+** SYS4AI students
 - **30+** Corporate training partners
 - **180+** Technical blog posts
 - **93** Column articles (45 Startup Gazetesi + 48 Aksu TV)
-- **34+** Certifications (EU, Google, BTK, Turkcell, LinkedIn, SHGM)
+- **30+** Certifications (EU, Google, BTK, Turkcell, LinkedIn, SHGM)
 
 ---
 
@@ -106,7 +106,7 @@ Infra       : Cloudflare, Plesk, Docker
 - **AI-readable profile**: [ertugrulakben.com/llms.txt](https://ertugrulakben.com/llms.txt)
 - **LinkedIn**: [linkedin.com/in/ertugrulakben](https://linkedin.com/in/ertugrulakben)
 - **Instagram**: [@ertugrulakben](https://instagram.com/ertugrulakben)
-- **YouTube**: [Ertuğrul Akben](https://youtube.com/c/ErtuğrulAkben)
+- **YouTube**: [Ertuğrul Akben](https://www.youtube.com/ertugrulakben)
 - **Upwork**: [upwork.com/freelancers/ertugrulakben](https://www.upwork.com/freelancers/ertugrulakben)
 - **Email**: [i@ertugrulakben.com](mailto:i@ertugrulakben.com)
 
